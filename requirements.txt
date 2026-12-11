@@ -1,0 +1,4 @@
+groq==0.37.1
+streamlit==1.66.1
+requests==2.34.2
+python-dotenv==1.2.4
